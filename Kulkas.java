@@ -13,4 +13,10 @@ public class Kulkas extends AlatElektronik{
     public int getJumlahPintu () {
         return jumlahPintu;
     }
+
+    @Override
+    public String getInfo() {
+        return String.format("Kulkas Merk: %s, Jml Pintu: %d, Harga: %.1f, Warna: %s", 
+            getMerk(), getJumlahPintu(), getHarga(), getWarna());
+    }
 }

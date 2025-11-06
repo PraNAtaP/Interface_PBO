@@ -32,4 +32,6 @@ public abstract class AlatElektronik {
     public void setMerk(String merk) {
         this.merk = merk;
     }
+
+    public abstract String getInfo();
 }

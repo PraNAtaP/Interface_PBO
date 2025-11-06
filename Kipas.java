@@ -13,4 +13,10 @@ public class Kipas extends AlatElektronik{
     public void setJenis (String jenis) {
         this.jenis = jenis;
     }
+
+    @Override
+    public String getInfo() {
+        return String.format("Kipas Merk: %s, Jenis: %s, Harga: %.1f, Warna: %s", 
+            getMerk(), getJenis(), getHarga(), getWarna());
+    }
 }
